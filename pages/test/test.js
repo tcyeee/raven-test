@@ -8,8 +8,9 @@ Page({
 
     // 步骤增加
     stepAdd() {
+        const count = this.data.step < 60 ? this.data.step + 1 : 60;
         this.setData({
-            step: this.data.step + 1
+            step: count
         })
     }
 });
