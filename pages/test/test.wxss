@@ -1,0 +1,8 @@
+page {
+    background-color: #ffffff;
+}
+
+.test_step_count {
+    width: 180rpx;
+    text-align: center;
+}
