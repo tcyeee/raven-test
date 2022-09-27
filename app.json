@@ -10,8 +10,7 @@
     "navigationBarBackgroundColor": "#fff",
     "navigationBarTitleText": "瑞文国际智力测试",
     "navigationBarTextStyle": "black",
-    "backgroundColor": "#ffffff",
-    "disableScroll": true
+    "backgroundColor": "#ffffff"
   },
   "usingComponents": {
     "cu-custom": "/colorui/components/cu-custom"

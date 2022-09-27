@@ -3,17 +3,22 @@ const app = getApp();
 Page({
     data: {
         CustomBar: app.globalData.CustomBar,
-        step: 1,
+        step: 59,
         // 题目>=25 时候, 有8个选择, 否则有6个
         ossBaseUrl: 'https://cy-program.oss-cn-hangzhou.aliyuncs.com/minigram_raven_test/img/',
         imgUrl: 'https://cy-program.oss-cn-hangzhou.aliyuncs.com/minigram_raven_test/img/1-0.png',
+        answerUser: Array(60),
     },
     onLoad: function (options) {
-
     },
 
     // 步骤增加
-    stepAdd() {
+    stepAdd(item) {
+        // 添加答案
+        let answerTmp = this.data.answerUser
+        answerTmp[this.data.step - 1] = Number(item.currentTarget.dataset.id) + 1
+        this.setData({answerUser: answerTmp})
+
         if (this.data.step === 60) {
             console.log("答题已经结束了!")
             this.toCalculate()
@@ -38,8 +43,10 @@ Page({
     },
 
     toCalculate() {
+        // 存储成绩
+        wx.setStorageSync('answerUser', this.data.answerUser)
         wx.redirectTo({
-            url: '../calculate/calculate'
+            url: '../calculate/calculate',
         })
     },
 });

@@ -15,7 +15,7 @@
         <view class="margin-left">请选择最合适的选项放在空白处</view>
         <view class="grid col-2 text-center padding">
             <view wx:for="{{step >= 25 ? 8 : 6}}" wx:for-item="item" wx:key="item"
-                  bindtap="stepAdd" class="test_step_item_box">
+                  data-id="{{item}}" bindtap="stepAdd" class="test_step_item_box">
                 <image class="test_step_item margin"
                        src="{{ossBaseUrl + step + '-' + (item+1) + '.png'}}"
                        mode="widthFix"/>
