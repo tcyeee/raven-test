@@ -17,6 +17,24 @@ Page({
                 time++
             }
         }
-        this.setData({time: time})
+        this.setDataLoad(time)
+    },
+
+    // 动态显示分数
+    setDataLoad(time) {
+        let that = this;
+        let i = 0;
+        numDH();
+        function numDH() {
+            if (i < 20) {
+                setTimeout(function () {
+                    that.setData({time: i})
+                    i++
+                    numDH();
+                }, 20)
+            } else {
+                that.setData({time: time})
+            }
+        }
     }
 });

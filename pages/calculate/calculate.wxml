@@ -1,4 +1,29 @@
 <view>
-    <view>这里是结算页面</view>
-    <view>{{time}}</view>
+
+    <!-- 得分面板 -->
+    <view class="calculate_score_box center">
+        <view class="text-center">
+            <view>您的智商得分为</view>
+            <view class="text-sl text-blue margin-tb-sm">{{70 + time}} +</view>
+            <text>超过了99.9%的参与者</text>
+            <view class="text-left padding margin-top-xl">
+                <text>恭喜! 您在本次智力测试中表现出色!\n </text>
+                <text>瑞文标准智力测试在鉴别高智商人群具有一定的局限性, 您可以通过更高级别的门萨测试来进一步鉴别自己在高智商人群中的相对水平</text>
+            </view>
+        </view>
+    </view>
+
+    <!-- 免责申明 -->
+    <view class="bg-gray margin padding flex text-gray">
+        <text class="cuIcon-infofill lg text-gray margin-top-xs"></text>
+        <text class="margin-left-sm">瑞文智力测验结果与测试参与着在测验时的精神状态, 周边环境等多种因素有关, 并不能完全代表一个人的真实智力水平, 测试结果仅供参考</text>
+    </view>
+
+    <!-- 关于测试数据说明 -->
+    <!--    <view>-->
+    <!--        <view>天才 [55,60] 智力超群</view>-->
+    <!--        <view>聪慧 [48,55) 智力优秀</view>-->
+    <!--        <view>正常 [34,48) 正常水平</view>-->
+    <!--        <view>迟钝 [0,34) 智力稍差</view>-->
+    <!--    </view>-->
 </view>

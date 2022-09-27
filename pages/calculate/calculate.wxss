@@ -1,0 +1,8 @@
+page {
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+.calculate_score_box {
+    min-height: 55vh;
+}

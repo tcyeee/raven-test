@@ -1,8 +1,8 @@
 {
   "pages": [
+    "pages/calculate/calculate",
     "pages/test/test",
-    "pages/index/index",
-    "pages/calculate/calculate"
+    "pages/index/index"
   ],
   "window": {
     "backgroundTextStyle": "light",
