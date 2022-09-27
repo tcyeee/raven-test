@@ -3,7 +3,7 @@ const app = getApp();
 Page({
     data: {
         CustomBar: app.globalData.CustomBar,
-        step: 59,
+        step: 1,
         // 题目>=25 时候, 有8个选择, 否则有6个
         ossBaseUrl: 'https://cy-program.oss-cn-hangzhou.aliyuncs.com/minigram_raven_test/img/',
         imgUrl: 'https://cy-program.oss-cn-hangzhou.aliyuncs.com/minigram_raven_test/img/1-0.png',

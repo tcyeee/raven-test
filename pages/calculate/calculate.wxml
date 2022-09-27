@@ -1,9 +1,4 @@
 <view>
     <view>这里是结算页面</view>
-    <view class="container log-list">
-        {{answerUser}}
-    </view>
-    <view class="container log-list">
-        {{answerRight}}
-    </view>
+    <view>{{time}}</view>
 </view>
