@@ -1,12 +1,28 @@
 <view>
-    <view class="padding bg-white flex align-center">
+    <view class="padding bg-white flex align-center" style="height:5vh">
         <view class="cu-progress round sm striped active">
             <view class="bg-green" style="width:{{step * 100 / 60 }}%;"/>
         </view>
         <view class="margin-left-sm text-gray test_step_count">( {{step}} / 60 )</view>
     </view>
 
-    <view class="text-center margin-top-xl">
-        <button class="cu-btn bg-grey lg" bindtap="stepAdd">下一题</button>
+    <!-- 题目 -->
+    <scroll-view scroll-y class="test_step_scroll">
+        <view class="center margin-tb-xl">
+            <image class="test_step_img" src="{{imgUrl}}" mode="widthFix"></image>
+        </view>
+        <!-- 选项 -->
+        <view class="margin-left">请选择最合适的选项放在空白处</view>
+        <view class="grid col-2 text-center padding">
+            <view wx:for="{{step >= 25 ? 8 : 6}}" wx:for-item="item" wx:key="item" class="test_step_item_box">
+                <image class="test_step_item margin"
+                       src="{{ossBaseUrl + step + '-' + (item+1) + '.png'}}"
+                       mode="widthFix"/>
+            </view>
+        </view>
+    </scroll-view>
+
+    <view class="cu-bar btn-group foot test_step_button">
+        <button class="cu-btn bg-grey lg" bindtap="stepAdd">上一题</button>
     </view>
 </view>

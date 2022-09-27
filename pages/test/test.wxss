@@ -6,3 +6,33 @@ page {
     width: 180rpx;
     text-align: center;
 }
+
+.test_step_img {
+    border: 1px solid gray;
+    border-radius: 10rpx;
+    width: 85vw;
+}
+
+.test_step_item {
+    width: 20vw;
+}
+
+.test_step_item_box {
+    background-color: #f0f0f0;
+    color: var(--black);
+}
+
+.test_step_item_box:hover {
+    background-color: var(--cyan);
+    color: var(--white);
+}
+
+.test_step_scroll {
+    min-height: 70vh;
+    max-height: 80vh;
+}
+
+.test_step_button {
+    height: 180rpx;
+    padding-bottom: 40rpx;
+}
