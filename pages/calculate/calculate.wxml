@@ -5,8 +5,7 @@
         <view class="text-center">
             <view>您的智商得分为</view>
             <view class="text-sl text-blue margin-tb-sm">{{70 + time}} +</view>
-<!--            <text>超过了99.9%的参与者</text>-->
-            <view class="text-left padding margin-top-xl">{{grade.desc}}</view>
+            <view class="text-left padding-xl margin-top-xl">{{grade.desc}}</view>
         </view>
     </view>
 

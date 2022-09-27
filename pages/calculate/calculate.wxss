@@ -6,3 +6,7 @@ page {
 .calculate_score_box {
     min-height: 55vh;
 }
+
+.calculate_name_box {
+
+}
