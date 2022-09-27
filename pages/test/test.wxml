@@ -14,7 +14,8 @@
         <!-- 选项 -->
         <view class="margin-left">请选择最合适的选项放在空白处</view>
         <view class="grid col-2 text-center padding">
-            <view wx:for="{{step >= 25 ? 8 : 6}}" wx:for-item="item" wx:key="item" class="test_step_item_box">
+            <view wx:for="{{step >= 25 ? 8 : 6}}" wx:for-item="item" wx:key="item"
+                  bindtap="stepAdd" class="test_step_item_box">
                 <image class="test_step_item margin"
                        src="{{ossBaseUrl + step + '-' + (item+1) + '.png'}}"
                        mode="widthFix"/>
@@ -22,7 +23,7 @@
         </view>
     </scroll-view>
 
-    <view class="cu-bar btn-group foot test_step_button">
-        <button class="cu-btn bg-grey lg" bindtap="stepAdd">上一题</button>
+    <view wx:if="{{step > 1}}" class="cu-bar btn-group foot test_step_button">
+        <button class="cu-btn bg-grey lg" bindtap="stepSubtract">上一题</button>
     </view>
 </view>
