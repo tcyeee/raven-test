@@ -1,0 +1,15 @@
+page {
+    background: white;
+}
+
+.pay_loading_animation {
+    width: 100rpx;
+    height: 100rpx;
+    margin-top: 20vh;
+    margin-bottom: 30rpx;
+}
+
+.pay_loading_finish {
+    margin-top: 20vh;
+    font-size: 100rpx;
+}

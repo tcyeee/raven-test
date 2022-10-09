@@ -70,5 +70,10 @@ Page({
                 that.setData({time: time})
             }
         }
+    },
+
+    // back to the index
+    toIndex() {
+        wx.redirectTo({url: '../index/index'})
     }
 });

@@ -1,0 +1,19 @@
+<view>
+    <view class="center">
+        <image wx:if="{{countDown > 0}}"
+               src="https://cy-program.oss-cn-hangzhou.aliyuncs.com/minigram_raven_test/common/loading.gif"
+               class="pay_loading_animation"/>
+        <text wx:else class="cuIcon-roundcheckfill lg text-green pay_loading_finish"></text>
+    </view>
+
+    <!-- 正在分析 -->
+    <view wx:if="{{countDown > 0}}">
+        <view class="text-center">正在分析结果..</view>
+    </view>
+    <view wx:else>
+        <view class="text-center">分析完成</view>
+        <view class="padding flex flex-direction margin-top-xl">
+            <button class="cu-btn bg-green lg" bindtap="toCalculate">点击查看</button>
+        </view>
+    </view>
+</view>

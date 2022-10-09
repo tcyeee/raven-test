@@ -3,11 +3,12 @@ const app = getApp();
 Page({
     data: {
         CustomBar: app.globalData.CustomBar,
-        step: 1,
+        step: 59,
         // 题目>=25 时候, 有8个选择, 否则有6个
         ossBaseUrl: 'https://cy-program.oss-cn-hangzhou.aliyuncs.com/minigram_raven_test/img/',
         imgUrl: 'https://cy-program.oss-cn-hangzhou.aliyuncs.com/minigram_raven_test/img/1-0.png',
         answerUser: Array(60),
+        imgLoading: true,    // 图片加载动画
     },
     onLoad: function (options) {
     },
@@ -27,6 +28,7 @@ Page({
         const count = this.data.step < 60 ? this.data.step + 1 : 60;
         this.setData({
             step: count,
+            imgLoading: true,    // 图片加载动画
             imgUrl: this.data.ossBaseUrl + count + '-0.png',
         })
     },
@@ -42,11 +44,16 @@ Page({
         })
     },
 
+    // 查看成绩
     toCalculate() {
-        // 存储成绩
         wx.setStorageSync('answerUser', this.data.answerUser)
-        wx.redirectTo({
-            url: '../calculate/calculate',
-        })
+        wx.redirectTo({url: '../pay/pay'})
     },
+
+    // 图片加载完成
+    loadingImg() {
+        this.setData({
+            imgLoading: false,    // 图片加载动画
+        })
+    }
 });

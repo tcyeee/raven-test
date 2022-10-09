@@ -1,26 +1,17 @@
 <!--index.wxml-->
 <view class="container">
+    <text class="index_title">瑞文国际测试</text>
 
-    <!-- 显示头像 -->
-    <view class="userinfo">
-        <block wx:if="{{canIUseOpenData}}">
-            <view class="userinfo-avatar">
-                <open-data type="userAvatarUrl"></open-data>
-            </view>
-            <open-data type="userNickName"></open-data>
-        </block>
-        <block wx:elif="{{!hasUserInfo}}">
-            <button wx:if="{{canIUseGetUserProfile}}" bindtap="getUserProfile">获取头像昵称</button>
-            <button wx:elif="{{canIUse}}" open-type="getUserInfo" bindgetuserinfo="getUserInfo">获取头像昵称</button>
-            <view wx:else>微信版本过低,无法使用</view>
-        </block>
-        <block wx:else>
-            <image class="userinfo-avatar" src="{{userInfo.avatarUrl}}" mode="cover"></image>
-            <text class="userinfo-nickname">{{userInfo.nickName}}</text>
-        </block>
-    </view>
 
-    <view class="usermotto">
-        <button bindtap="bindViewTap">开始测试</button>
+    <text class="index_description">
+        瑞文测试都具有跨语言、跨文化应用的优势，是国际上非常流行的智力水平测查量表之一。
+
+        ATS提供的这个版本为瑞文高级推理测验的改编版本(Hannon，2002)，结合了最先进的项目反应理论，综合考虑了测验过程中答题者的作答情况，能够更准确地衡量智力水平。
+
+        本测验适合16岁以上具有高中文化水平的成人使用
+    </text>
+
+    <view class="padding flex flex-direction">
+        <button class="cu-btn bg-green lg margin-top" bindtap="bindViewTap">开始测试</button>
     </view>
 </view>

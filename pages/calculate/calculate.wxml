@@ -9,6 +9,8 @@
         </view>
     </view>
 
+    <button class="margin-bottom-xl" bindtap="toIndex">再次测试</button>
+
     <!-- 免责申明 -->
     <view class="bg-gray margin padding flex text-gray">
         <text class="cuIcon-infofill lg text-gray margin-top-xs"></text>

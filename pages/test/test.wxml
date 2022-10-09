@@ -9,7 +9,7 @@
     <!-- 题目 -->
     <scroll-view scroll-y class="test_step_scroll">
         <view class="center margin-tb-xl">
-            <image class="test_step_img" src="{{imgUrl}}" mode="widthFix"></image>
+            <image class="test_step_img" bindload="loadingImg" src="{{imgUrl}}" mode="widthFix"></image>
         </view>
         <!-- 选项 -->
         <view class="margin-left">请选择最合适的选项放在空白处</view>
