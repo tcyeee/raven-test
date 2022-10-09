@@ -13,7 +13,7 @@
 
     <!-- 免责申明 -->
     <view class="bg-gray margin padding flex text-gray">
-        <text class="cuIcon-infofill lg text-gray margin-top-xs"></text>
+        <text class="cuIcon-infofill lg text-gray margin-top-xs"/>
         <text class="margin-left-sm">瑞文智力测验结果与测试参与着在测验时的精神状态, 周边环境等多种因素有关, 并不能完全代表一个人的真实智力水平, 测试结果仅供参考</text>
     </view>
 </view>

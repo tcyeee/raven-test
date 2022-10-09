@@ -15,6 +15,7 @@
 }
 
 .index_description {
+    user-select: none;
     margin: 40rpx;
     text-align: left;
 }
